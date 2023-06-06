@@ -1,1 +1,8 @@
-Welcome to the Dotfiles wiki!
+Welcome to my Dotfiles wiki! :tada:
+
+In this wiki, you will find documentation and article about my configurations.  
+These documentations will help you set up my configurations and their dependencies.
+
+You also have documentation and articles about common topics in [`Common/`](/Common/).
+
+Do not hesitate to use the right side bar to navigate. :arrow_right::arrow_right::arrow_right::arrow_right:
