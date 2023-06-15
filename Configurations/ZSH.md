@@ -4,4 +4,23 @@ Here you will find documentation about my ZSH configuration.
 
 ## Files and folders
 
-<!-- TODO: Add a list of files and folders -->
+- [`.zshrc`](/dot_zshrc.tmpl)
+
+## Other configurations
+
+### `.zsh_profile`
+
+One good thing to do is to create a local file called `.zsh_profile` in your home directory.  
+This file could contain anything to add to your ZSH configuration, for example:
+
+**Aliases**
+---
+Custom aliases that are specific to your machine.  
+```sh
+alias mca="echo my custom alias && ls"
+```
+
+**Env vars**
+---
+Defines private environment variables that should not be shared or that are specific to your machine.
+- `GITHUB_API_TOKEN`: Your Github token, this variable is used by the Github vim plugin.
