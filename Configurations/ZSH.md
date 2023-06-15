@@ -4,7 +4,7 @@ Here you will find documentation about my ZSH configuration.
 
 ## Files and folders
 
-- [`.zshrc`](/dot_zshrc.tmpl)
+- [`.zshrc`](https://github.com/Curs3W4ll/Dotfiles/blob/main/dot_zshrc.tmpl)
 
 ## Other configurations
 
