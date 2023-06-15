@@ -15,6 +15,8 @@ Do not hesitate to use the right sidebar to navigate. :arrow_right::arrow_right:
 
 ### Files and programs
 
+- [`ZSH`](https://github.com/Curs3W4ll/Dotfiles/wiki/ZSH)
+
 ### Special topics
 
 ## Deployment
