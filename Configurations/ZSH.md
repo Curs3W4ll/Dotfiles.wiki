@@ -8,6 +8,7 @@ My ZSH configuration uses OhMyZSH with plugins and the p10k theme.
 ## Files and folders
 
 - [`.zshrc`](https://github.com/Curs3W4ll/Dotfiles/blob/main/dot_zshrc.tmpl)
+- [`.p10k.zsh`](https://github.com/Curs3W4ll/Dotfiles/blob/main/dot_p10k.zsh)
 
 ## Other configurations
 
