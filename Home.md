@@ -16,6 +16,10 @@ Do not hesitate to use the right sidebar to navigate. :arrow_right::arrow_right:
 ### Files and programs
 
 - [`ZSH`](https://github.com/Curs3W4ll/Dotfiles/wiki/ZSH)
+- [`Terminator`](https://github.com/Curs3W4ll/Dotfiles/wiki/Terminator)
+- [`Git`](https://github.com/Curs3W4ll/Dotfiles/wiki/Git)
+- [`Neovim`](https://github.com/Curs3W4ll/Dotfiles/wiki/Neovim)
+- [`Neovim` (old version, vimscript)](https://github.com/Curs3W4ll/Dotfiles/wiki/Neovim_vimscript)
 
 ### Special topics
 
