@@ -2,11 +2,13 @@
 
 Here you will find documentation about my old Neovim configuration (Vimscript).
 
+This configuration is not synchronized using `chezmoi`, the only way to install it is by using manual installers.
+
 **:warning: Please note this configuration is not maintained anymore**
 
 ## Files and folders
 
-<!-- TODO: Add a list of files and folders -->
+- [`.config/nvim`](https://github.com/Curs3W4ll/Dotfiles/tree/main/nvim_vimscript)
 
 ## Dependencies
 
