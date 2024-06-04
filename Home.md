@@ -17,6 +17,7 @@ Do not hesitate to use the right sidebar to navigate. :arrow_right::arrow_right:
 
 - [`ZSH`](https://github.com/Curs3W4ll/Dotfiles/wiki/ZSH)
 - [`Terminator`](https://github.com/Curs3W4ll/Dotfiles/wiki/Terminator)
+- [`ITerm2`](https://github.com/Curs3W4ll/Dotfiles/wiki/ITerm2)
 - [`Git`](https://github.com/Curs3W4ll/Dotfiles/wiki/Git)
 - [`Neovim`](https://github.com/Curs3W4ll/Dotfiles/wiki/Neovim)
 - [`Neovim` (old version, vimscript)](https://github.com/Curs3W4ll/Dotfiles/wiki/Neovim_vimscript)
